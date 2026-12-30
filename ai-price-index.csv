@@ -1,0 +1,219 @@
+country,country_code,plan,vendor,local_price,usd_monthly,vs_us_price_pct,excludes_sales_tax,note,read_on,source
+Argentina,AR,ChatGPT Plus,OpenAI,US$19.99,19.99,0.0,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Argentina,AR,Claude Pro,Anthropic,$20.00,20.00,0.0,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Argentina,AR,Google AI Pro,Google,USD 19.99,19.99,0.0,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Argentina,AR,Perplexity Pro,Perplexity,USD 20,20.00,0.0,false,,2026-10-12,Apple App Store
+Argentina,AR,SuperGrok,xAI,USD 30,30.00,0.0,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Australia,AU,ChatGPT Plus,OpenAI,A$29.99,20.94,4.8,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Australia,AU,Claude Pro,Anthropic,A$30.00,20.96,4.8,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Australia,AU,Google AI Pro,Google,A$32.99,23.01,15.1,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Australia,AU,Perplexity Pro,Perplexity,A$30,20.92,4.6,false,,2026-10-12,Apple App Store
+Australia,AU,SuperGrok,xAI,A$50,34.87,16.2,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Austria,AT,Perplexity Pro,Perplexity,€22,24.64,23.2,false,,2026-10-12,Apple App Store
+Austria,AT,SuperGrok,xAI,€35,39.20,30.7,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Belgium,BE,Perplexity Pro,Perplexity,€22,24.64,23.2,false,,2026-10-12,Apple App Store
+Belgium,BE,SuperGrok,xAI,€35,39.20,30.7,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Brazil,BR,ChatGPT Plus,OpenAI,R$99.90,19.96,-0.2,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Brazil,BR,Claude Pro,Anthropic,R$129.90,26.04,30.2,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Brazil,BR,Google AI Pro,Google,R$96.90,19.42,-2.9,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Brazil,BR,Perplexity Pro,Perplexity,R$129.90,26.04,30.2,false,also R$99.90,2026-10-12,Apple App Store
+Brazil,BR,SuperGrok,xAI,R$149.90,30.05,0.2,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Canada,CA,ChatGPT Plus,OpenAI,CA$24.99,17.57,-12.1,true,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Canada,CA,Claude Pro,Anthropic,CA$28.00,19.64,-1.8,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Canada,CA,Google AI Pro,Google,CA$26.99,18.93,-5.3,true,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Canada,CA,Perplexity Pro,Perplexity,CA$25,17.53,-12.3,true,,2026-10-12,Apple App Store
+Canada,CA,SuperGrok,xAI,CA$40,28.05,-6.5,true,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Chile,CL,Google AI Pro,Google,"CLP 21,490",22.00,10.1,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Chile,CL,Perplexity Pro,Perplexity,"CLP 22,990",23.54,17.7,false,,2026-10-12,Apple App Store
+Chile,CL,SuperGrok,xAI,"CLP 34,990",35.82,19.4,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Colombia,CO,Claude Pro,Anthropic,"COP 99,900",31.37,56.9,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Colombia,CO,Google AI Pro,Google,"COP 79,000",24.77,23.9,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Colombia,CO,Perplexity Pro,Perplexity,"COP 99,900",31.32,56.6,false,,2026-10-12,Apple App Store
+Colombia,CO,SuperGrok,xAI,"COP 129,900",40.72,35.7,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Czechia,CZ,ChatGPT Plus,OpenAI,CZK 499,22.95,14.8,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Czechia,CZ,Perplexity Pro,Perplexity,499 Kč,22.93,14.7,false,,2026-10-12,Apple App Store
+Czechia,CZ,SuperGrok,xAI,799 Kč,36.71,22.4,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Denmark,DK,ChatGPT Plus,OpenAI,DKK 179,26.83,34.2,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Denmark,DK,Claude Pro,Anthropic,179 kr,26.82,34.1,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Denmark,DK,Google AI Pro,Google,169 kr,25.32,26.7,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Denmark,DK,Perplexity Pro,Perplexity,179 kr,26.82,34.1,false,,2026-10-12,Apple App Store
+Denmark,DK,SuperGrok,xAI,249 kr,37.31,24.4,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Egypt,EG,Claude Pro,Anthropic,EGP 999.99,19.09,-4.5,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Egypt,EG,Google AI Pro,Google,EGP 939.99,17.88,-10.6,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Egypt,EG,Perplexity Pro,Perplexity,EGP 999.99,19.02,-4.9,false,,2026-10-12,Apple App Store
+Egypt,EG,SuperGrok,xAI,"EGP 1,499.99",28.53,-4.9,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Finland,FI,Perplexity Pro,Perplexity,€22,24.64,23.2,false,,2026-10-12,Apple App Store
+Finland,FI,SuperGrok,xAI,€35,39.20,30.7,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+France,FR,ChatGPT Plus,OpenAI,€22.99,25.76,28.9,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+France,FR,Claude Pro,Anthropic,€22.00,24.65,23.2,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+France,FR,Google AI Pro,Google,€21.99,24.63,23.2,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+France,FR,Perplexity Pro,Perplexity,€22,24.64,23.2,false,,2026-10-12,Apple App Store
+France,FR,SuperGrok,xAI,€35,39.20,30.7,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Germany,DE,ChatGPT Plus,OpenAI,€22.99,25.76,28.9,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Germany,DE,Claude Pro,Anthropic,€22.00,24.65,23.2,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Germany,DE,Google AI Pro,Google,€21.99,24.63,23.2,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Germany,DE,Perplexity Pro,Perplexity,€22,24.64,23.2,false,,2026-10-12,Apple App Store
+Germany,DE,SuperGrok,xAI,€35,39.20,30.7,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Greece,GR,Perplexity Pro,Perplexity,€22,24.64,23.2,false,,2026-10-12,Apple App Store
+Greece,GR,SuperGrok,xAI,€35,39.20,30.7,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Hong Kong,HK,Google AI Pro,Google,HK$158,20.13,0.7,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Hong Kong,HK,Perplexity Pro,Perplexity,HK$148,18.86,-5.7,false,,2026-10-12,Apple App Store
+Hong Kong,HK,SuperGrok,xAI,HK$228,29.05,-3.2,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Hungary,HU,ChatGPT Plus,OpenAI,"HUF 8,990",27.59,38.0,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Hungary,HU,Claude Pro,Anthropic,"HUF 8,990",27.44,37.2,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Hungary,HU,Google AI Pro,Google,"HUF 8,790",26.97,34.9,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Hungary,HU,Perplexity Pro,Perplexity,"HUF 8,990",27.59,37.9,false,,2026-10-12,Apple App Store
+Hungary,HU,SuperGrok,xAI,"HUF 12,990",39.86,32.9,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+India,IN,ChatGPT Plus,OpenAI,"₹1,999",20.67,3.4,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+India,IN,Claude Pro,Anthropic,"₹1,999",20.67,3.4,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+India,IN,Google AI Pro,Google,"₹1,950",20.37,1.9,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+India,IN,Perplexity Pro,Perplexity,"₹1,999",20.88,4.4,false,,2026-10-12,Apple App Store
+India,IN,SuperGrok,xAI,"₹2,900",30.29,1.0,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Indonesia,ID,ChatGPT Plus,OpenAI,"Rp349,000",19.52,-2.4,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Indonesia,ID,Claude Pro,Anthropic,"Rp 349,000",19.51,-2.4,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Indonesia,ID,Google AI Pro,Google,"Rp 309,000",17.25,-13.7,false,shown as Rp 309ribu,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Indonesia,ID,Perplexity Pro,Perplexity,"Rp 349,000",19.48,-2.6,false,,2026-10-12,Apple App Store
+Indonesia,ID,SuperGrok,xAI,"Rp 499,000",27.86,-7.1,false,shown as Rp 499ribu,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Ireland,IE,Perplexity Pro,Perplexity,€22,24.64,23.2,false,,2026-10-12,Apple App Store
+Ireland,IE,SuperGrok,xAI,€35,39.20,30.7,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Israel,IL,ChatGPT Plus,OpenAI,₪69.90,22.86,14.4,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Israel,IL,Perplexity Pro,Perplexity,₪69.90,22.80,14.0,false,,2026-10-12,Apple App Store
+Israel,IL,SuperGrok,xAI,₪99.90,32.58,8.6,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Italy,IT,ChatGPT Plus,OpenAI,€22.99,25.76,28.9,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Italy,IT,Claude Pro,Anthropic,€22.00,24.65,23.2,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Italy,IT,Google AI Pro,Google,€21.99,24.63,23.2,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Italy,IT,Perplexity Pro,Perplexity,€22,24.64,23.2,false,,2026-10-12,Apple App Store
+Italy,IT,SuperGrok,xAI,€35,39.20,30.7,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Japan,JP,ChatGPT Plus,OpenAI,"¥3,000",18.96,-5.2,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Japan,JP,Claude Pro,Anthropic,"¥3,000",18.95,-5.2,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Japan,JP,Google AI Pro,Google,"¥2,900",18.31,-8.4,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Japan,JP,Perplexity Pro,Perplexity,"¥3,000",18.94,-5.3,false,,2026-10-12,Apple App Store
+Japan,JP,SuperGrok,xAI,"¥5,000",31.57,5.2,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Kazakhstan,KZ,Perplexity Pro,Perplexity,"11,990₸",26.45,32.3,false,"also 9,990₸",2026-10-12,Apple App Store
+Kazakhstan,KZ,SuperGrok,xAI,"14,990₸",33.06,10.2,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Kenya,KE,ChatGPT Plus,OpenAI,US$22.99,22.99,15.0,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Kenya,KE,Google AI Pro,Google,USD 19.99,19.99,0.0,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Kenya,KE,Perplexity Pro,Perplexity,USD 25,25.00,25.0,false,,2026-10-12,Apple App Store
+Kenya,KE,SuperGrok,xAI,USD 40,40.00,33.3,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Malaysia,MY,ChatGPT Plus,OpenAI,RM99.90,24.46,22.4,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Malaysia,MY,Google AI Pro,Google,RM97.90,23.97,19.9,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Malaysia,MY,Perplexity Pro,Perplexity,RM99.90,24.46,22.3,false,,2026-10-12,Apple App Store
+Malaysia,MY,SuperGrok,xAI,RM129.90,31.81,6.0,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Mexico,MX,ChatGPT Plus,OpenAI,MX$399,21.92,9.7,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Mexico,MX,Claude Pro,Anthropic,MX$399,21.67,8.4,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Mexico,MX,Google AI Pro,Google,MX$395,21.45,7.3,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Mexico,MX,Perplexity Pro,Perplexity,MX$399,21.67,8.4,false,,2026-10-12,Apple App Store
+Mexico,MX,SuperGrok,xAI,MX$599,32.53,8.4,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Nepal,NP,ChatGPT Plus,OpenAI,US$19.99,19.99,0.0,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Nepal,NP,Claude Pro,Anthropic,$25.00,25.00,25.0,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Nepal,NP,Google AI Pro,Google,USD 19.99,19.99,0.0,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Nepal,NP,Perplexity Pro,Perplexity,USD 25,25.00,25.0,false,,2026-10-12,Apple App Store
+Nepal,NP,SuperGrok,xAI,USD 40,40.00,33.3,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Netherlands,NL,Perplexity Pro,Perplexity,€22,24.64,23.2,false,,2026-10-12,Apple App Store
+Netherlands,NL,SuperGrok,xAI,€35,39.20,30.7,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+New Zealand,NZ,ChatGPT Plus,OpenAI,NZ$39.99,22.45,12.3,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+New Zealand,NZ,Perplexity Pro,Perplexity,NZ$40,22.41,12.1,false,,2026-10-12,Apple App Store
+New Zealand,NZ,SuperGrok,xAI,NZ$50,28.01,-6.6,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Nigeria,NG,Claude Pro,Anthropic,"₦29,900",22.45,12.3,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Nigeria,NG,Google AI Pro,Google,"₦28,500",21.40,7.1,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Nigeria,NG,Perplexity Pro,Perplexity,"₦29,900",22.45,12.3,false,,2026-10-12,Apple App Store
+Nigeria,NG,SuperGrok,xAI,"₦49,900",37.47,24.9,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Norway,NO,ChatGPT Plus,OpenAI,NOK 249,26.04,30.3,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Norway,NO,Claude Pro,Anthropic,249 kr,26.05,30.3,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Norway,NO,Google AI Pro,Google,259 kr,27.07,35.4,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Norway,NO,Perplexity Pro,Perplexity,249 kr,26.02,30.1,false,,2026-10-12,Apple App Store
+Norway,NO,SuperGrok,xAI,399 kr,41.70,39.0,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Pakistan,PK,Claude Pro,Anthropic,"Rs 4,900",17.68,-11.6,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Pakistan,PK,Google AI Pro,Google,"Rs 5,600",20.23,1.2,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Pakistan,PK,Perplexity Pro,Perplexity,"Rs 4,900",17.71,-11.4,false,,2026-10-12,Apple App Store
+Pakistan,PK,SuperGrok,xAI,"Rs 7,900",28.55,-4.8,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Peru,PE,Perplexity Pro,Perplexity,S/89.90,26.23,31.2,false,also S/79.90,2026-10-12,Apple App Store
+Peru,PE,SuperGrok,xAI,S/119.90,34.98,16.6,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Philippines,PH,ChatGPT Plus,OpenAI,₱999,15.90,-20.5,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Philippines,PH,Claude Pro,Anthropic,"₱1,290",20.54,2.7,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Philippines,PH,Google AI Pro,Google,"₱1,100",17.52,-12.4,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Philippines,PH,Perplexity Pro,Perplexity,"₱1,290",20.55,2.8,false,also ₱999,2026-10-12,Apple App Store
+Philippines,PH,SuperGrok,xAI,"₱1,790",28.52,-4.9,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Poland,PL,ChatGPT Plus,OpenAI,PLN 99.99,25.56,27.9,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Poland,PL,Google AI Pro,Google,97.99 zł,25.01,25.1,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Poland,PL,Perplexity Pro,Perplexity,99.99 zł,25.52,27.6,false,,2026-10-12,Apple App Store
+Poland,PL,SuperGrok,xAI,149.99 zł,38.29,27.6,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Portugal,PT,Perplexity Pro,Perplexity,€22,24.64,23.2,false,,2026-10-12,Apple App Store
+Portugal,PT,SuperGrok,xAI,€35,39.20,30.7,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Qatar,QA,Perplexity Pro,Perplexity,QAR 69.99,19.23,-3.8,false,,2026-10-12,Apple App Store
+Qatar,QA,SuperGrok,xAI,QAR 99.99,27.47,-8.4,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Romania,RO,ChatGPT Plus,OpenAI,RON 99.99,20.98,5.0,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Romania,RO,Perplexity Pro,Perplexity,99.99 lei,20.99,4.9,false,,2026-10-12,Apple App Store
+Romania,RO,SuperGrok,xAI,149.99 lei,31.49,5.0,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Russia,RU,Perplexity Pro,Perplexity,"1,790 ₽",21.01,5.0,false,,2026-10-12,Apple App Store
+Saudi Arabia,SA,Google AI Pro,Google,SAR 85.99,22.93,14.7,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Saudi Arabia,SA,Perplexity Pro,Perplexity,SAR 89.99,24.00,20.0,false,,2026-10-12,Apple App Store
+Saudi Arabia,SA,SuperGrok,xAI,SAR 129.99,34.66,15.5,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Singapore,SG,ChatGPT Plus,OpenAI,S$29.98,23.41,17.1,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Singapore,SG,Google AI Pro,Google,S$28.90,22.57,12.9,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Singapore,SG,Perplexity Pro,Perplexity,S$29.98,23.42,17.1,false,,2026-10-12,Apple App Store
+Singapore,SG,SuperGrok,xAI,S$39.98,31.23,4.1,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+South Africa,ZA,ChatGPT Plus,OpenAI,ZAR 399.99,24.19,21.0,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+South Africa,ZA,Google AI Pro,Google,R429.99,26.05,30.3,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+South Africa,ZA,Perplexity Pro,Perplexity,R399.99,24.23,21.2,false,,2026-10-12,Apple App Store
+South Africa,ZA,SuperGrok,xAI,R599.99,36.35,21.2,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+South Korea,KR,ChatGPT Plus,OpenAI,"₩29,000",21.62,8.2,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+South Korea,KR,Claude Pro,Anthropic,"₩33,000",24.62,23.1,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+South Korea,KR,Google AI Pro,Google,"₩29,000",21.71,8.6,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+South Korea,KR,Perplexity Pro,Perplexity,"₩33,000",24.70,23.5,false,"also ₩29,000",2026-10-12,Apple App Store
+South Korea,KR,SuperGrok,xAI,"₩44,000",32.94,9.8,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Spain,ES,ChatGPT Plus,OpenAI,€22.99,25.76,28.9,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Spain,ES,Claude Pro,Anthropic,€22.00,24.65,23.2,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Spain,ES,Google AI Pro,Google,€21.99,24.63,23.2,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Spain,ES,Perplexity Pro,Perplexity,€22,24.64,23.2,false,,2026-10-12,Apple App Store
+Spain,ES,SuperGrok,xAI,€35,39.20,30.7,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Sri Lanka,LK,ChatGPT Plus,OpenAI,US$19.99,19.99,0.0,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Sri Lanka,LK,Claude Pro,Anthropic,$20.00,20.00,0.0,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Sri Lanka,LK,Google AI Pro,Google,USD 19.99,19.99,0.0,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Sri Lanka,LK,Perplexity Pro,Perplexity,USD 20,20.00,0.0,false,,2026-10-12,Apple App Store
+Sri Lanka,LK,SuperGrok,xAI,USD 30,30.00,0.0,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Sweden,SE,ChatGPT Plus,OpenAI,SEK 249,24.99,25.0,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Sweden,SE,Claude Pro,Anthropic,249 kr,24.91,24.6,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Sweden,SE,Google AI Pro,Google,255 kr,25.48,27.5,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Sweden,SE,Perplexity Pro,Perplexity,249 kr,24.88,24.4,false,,2026-10-12,Apple App Store
+Sweden,SE,SuperGrok,xAI,399 kr,39.87,32.9,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Switzerland,CH,ChatGPT Plus,OpenAI,CHF 20,24.07,20.4,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Switzerland,CH,Google AI Pro,Google,CHF 17.00,20.46,2.4,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Switzerland,CH,Perplexity Pro,Perplexity,CHF 18,21.66,8.3,false,also CHF 20,2026-10-12,Apple App Store
+Switzerland,CH,SuperGrok,xAI,CHF 30,36.10,20.3,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Taiwan,TW,ChatGPT Plus,OpenAI,NT$690,21.65,8.3,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Taiwan,TW,Claude Pro,Anthropic,NT$690,21.59,7.9,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Taiwan,TW,Google AI Pro,Google,NT$650,20.35,1.8,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Taiwan,TW,Perplexity Pro,Perplexity,NT$690,21.60,8.0,false,,2026-10-12,Apple App Store
+Taiwan,TW,SuperGrok,xAI,NT$990,31.00,3.3,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Thailand,TH,ChatGPT Plus,OpenAI,฿699,20.85,4.3,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Thailand,TH,Claude Pro,Anthropic,฿699,20.79,3.9,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Thailand,TH,Google AI Pro,Google,฿750,22.36,11.9,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Thailand,TH,Perplexity Pro,Perplexity,฿699,20.83,4.1,false,,2026-10-12,Apple App Store
+Thailand,TH,SuperGrok,xAI,฿999,29.78,-0.7,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Turkey,TR,ChatGPT Plus,OpenAI,₺999.99,20.34,1.8,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Turkey,TR,Claude Pro,Anthropic,₺999.99,20.31,1.5,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Turkey,TR,Google AI Pro,Google,₺869.99,17.63,-11.8,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Turkey,TR,Perplexity Pro,Perplexity,₺999.99,20.27,1.4,false,,2026-10-12,Apple App Store
+Turkey,TR,SuperGrok,xAI,"₺1,299.99",26.35,-12.2,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Ukraine,UA,ChatGPT Plus,OpenAI,US$22.99,22.99,15.0,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Ukraine,UA,Perplexity Pro,Perplexity,USD 25,25.00,25.0,false,,2026-10-12,Apple App Store
+Ukraine,UA,SuperGrok,xAI,USD 40,40.00,33.3,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+United Arab Emirates,AE,Google AI Pro,Google,AED 76.99,20.96,4.9,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+United Arab Emirates,AE,Perplexity Pro,Perplexity,AED 79.99,21.78,8.9,false,,2026-10-12,Apple App Store
+United Arab Emirates,AE,SuperGrok,xAI,AED 119.99,32.67,8.9,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+United Kingdom,GB,ChatGPT Plus,OpenAI,£19.99,26.43,32.2,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+United Kingdom,GB,Claude Pro,Anthropic,£20.00,26.46,32.3,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+United Kingdom,GB,Google AI Pro,Google,£18.99,25.13,25.7,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+United Kingdom,GB,Perplexity Pro,Perplexity,£20,26.47,32.3,false,,2026-10-12,Apple App Store
+United Kingdom,GB,SuperGrok,xAI,£30,39.71,32.4,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+United States,US,ChatGPT Plus,OpenAI,$19.99,19.99,0.0,true,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+United States,US,Claude Pro,Anthropic,$20.00,20.00,0.0,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+United States,US,Google AI Pro,Google,$19.99,19.99,0.0,true,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+United States,US,Perplexity Pro,Perplexity,$20,20.00,0.0,true,,2026-10-12,Apple App Store
+United States,US,SuperGrok,xAI,$30,30.00,0.0,true,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
+Vietnam,VN,ChatGPT Plus,OpenAI,"₫499,000",19.47,-2.6,false,,2026-10-11,https://whizi.io/resources/chatgpt-plus-price-by-country/
+Vietnam,VN,Claude Pro,Anthropic,"₫599,000",23.16,15.8,false,,2026-10-11,https://whizi.io/resources/claude-pro-price-by-country/
+Vietnam,VN,Google AI Pro,Google,"₫489,000",18.88,-5.6,false,,2026-10-12,https://whizi.io/resources/google-ai-pro-price-by-country/
+Vietnam,VN,Perplexity Pro,Perplexity,"599,000đ",23.13,15.6,false,"also 499,000đ",2026-10-12,Apple App Store
+Vietnam,VN,SuperGrok,xAI,"799,000đ",30.86,2.9,false,,2026-10-12,https://whizi.io/resources/supergrok-price-by-country/
